@@ -1,6 +1,12 @@
 @import "tailwindcss";
 
 :root {
+  font-family: "Patrick Hand", cursive;
+  /* font-weight: 400; */
+  /* font-style: normal; */
+  font-size: 1.7em;
+  /* font-size: 1.8em; */
+
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -10,3 +16,38 @@
 body {
   margin: 0;
 }
+
+.bg-dark {
+  background-color: #222222;
+}
+
+.text-dark {
+  color: #222222;
+}
+
+.border-dark {
+  border-color: #222222;
+}
+
+.bg-light {
+  background-color: #D0CCC7;
+  /* background-color: #F0E2DF; */
+  /* background-color: red; */
+}
+
+.text-light {
+  /* color: #D0CCC7; */
+  color: #F0E2DF;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
